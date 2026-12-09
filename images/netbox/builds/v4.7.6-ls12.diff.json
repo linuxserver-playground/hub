@@ -1,0 +1,174 @@
+{
+ "image": "netbox",
+ "branch": "master",
+ "tag": "v4.7.6-ls12",
+ "previous_tag": "v4.7.6-ls11",
+ "classification": "base",
+ "reasons": [
+  "base image digest changed",
+  "packages changed",
+  "1 commit (ba65bbe → 4020da0): the pipeline's own package table update"
+ ],
+ "upstream": {
+  "from": "v4.7.6",
+  "to": "v4.7.6",
+  "changed": false
+ },
+ "commit": {
+  "from": "ba65bbebf2eb48e2690467dd4d481507188be0bd",
+  "to": "4020da04388ed2eba5eb7daf84152326644f60c1",
+  "changed": true,
+  "compare_url": "https://github.com/linuxserver-playground/docker-netbox/compare/ba65bbebf2eb48e2690467dd4d481507188be0bd...4020da04388ed2eba5eb7daf84152326644f60c1",
+  "commits": [
+   {
+    "sha": "4020da04388ed2eba5eb7daf84152326644f60c1",
+    "subject": "Update package versions [skip ci]",
+    "author": {
+     "name": "github-actions[bot]",
+     "login": "github-actions[bot]"
+    },
+    "date": "2026-11-24T20:37:21Z",
+    "url": "https://github.com/linuxserver-playground/docker-netbox/commit/4020da04388ed2eba5eb7daf84152326644f60c1",
+    "bot": true
+   }
+  ],
+  "count": 1,
+  "truncated": false,
+  "areas": {
+   "packages": 1
+  }
+ },
+ "trigger": "packages",
+ "base": {
+  "from": {
+   "family": "alpine",
+   "image": "ghcr.io/linuxserver-playground/baseimage-alpine:3.23",
+   "digest": "sha256:d805fbda136a7406a9e3c63ca8bc943dd68393baa13810172d1e749ab06064a2"
+  },
+  "to": {
+   "family": "alpine",
+   "image": "ghcr.io/linuxserver-playground/baseimage-alpine:3.23",
+   "digest": "sha256:bad3ec181b56a308bdfd97c9adf8f7aa3e06100e34e6a8baca926fc37d8e5bc7"
+  },
+  "changed": true
+ },
+ "size": {
+  "amd64": {
+   "from": 132438167,
+   "to": 132077631,
+   "delta": -360536
+  },
+  "arm64": {
+   "from": 132048293,
+   "to": 131690053,
+   "delta": -358240
+  }
+ },
+ "config": {
+  "env": {
+   "added": [],
+   "removed": [],
+   "changed": []
+  },
+  "exposed_ports": {
+   "added": [],
+   "removed": []
+  },
+  "volumes": {
+   "added": [],
+   "removed": []
+  }
+ },
+ "dockerfile": {
+  "amd64": "",
+  "arm64": ""
+ },
+ "packages": {
+  "amd64": {
+   "apk": {
+    "added": [],
+    "removed": [],
+    "upgraded": [
+     {
+      "name": "libexpat",
+      "from": "2.10.0-r0",
+      "to": "2.11.0-r0",
+      "purl": "pkg:apk/alpine/libexpat@2.11.0-r0?arch=x86_64&distro=alpine-3.23.8&upstream=expat"
+     },
+     {
+      "name": "libffi",
+      "from": "3.8.1-r0",
+      "to": "3.8.2-r0",
+      "purl": "pkg:apk/alpine/libffi@3.8.2-r0?arch=x86_64&distro=alpine-3.23.8"
+     },
+     {
+      "name": "libxml2",
+      "from": "2.13.9-r1",
+      "to": "2.13.9-r2",
+      "purl": "pkg:apk/alpine/libxml2@2.13.9-r2?arch=x86_64&distro=alpine-3.23.8"
+     }
+    ],
+    "downgraded": []
+   },
+   "python": {
+    "added": [],
+    "removed": [],
+    "upgraded": [
+     {
+      "name": "platformdirs",
+      "from": "4.14.8",
+      "to": "4.14.9",
+      "purl": "pkg:pypi/platformdirs@4.14.9"
+     }
+    ],
+    "downgraded": []
+   }
+  },
+  "arm64": {
+   "apk": {
+    "added": [],
+    "removed": [],
+    "upgraded": [
+     {
+      "name": "libexpat",
+      "from": "2.10.0-r0",
+      "to": "2.11.0-r0",
+      "purl": "pkg:apk/alpine/libexpat@2.11.0-r0?arch=aarch64&distro=alpine-3.23.8&upstream=expat"
+     },
+     {
+      "name": "libffi",
+      "from": "3.8.1-r0",
+      "to": "3.8.2-r0",
+      "purl": "pkg:apk/alpine/libffi@3.8.2-r0?arch=aarch64&distro=alpine-3.23.8"
+     },
+     {
+      "name": "libxml2",
+      "from": "2.13.9-r1",
+      "to": "2.13.9-r2",
+      "purl": "pkg:apk/alpine/libxml2@2.13.9-r2?arch=aarch64&distro=alpine-3.23.8"
+     }
+    ],
+    "downgraded": []
+   },
+   "python": {
+    "added": [],
+    "removed": [],
+    "upgraded": [
+     {
+      "name": "platformdirs",
+      "from": "4.14.8",
+      "to": "4.14.9",
+      "purl": "pkg:pypi/platformdirs@4.14.9"
+     }
+    ],
+    "downgraded": []
+   }
+  }
+ },
+ "totals": {
+  "added": 0,
+  "removed": 0,
+  "upgraded": 8,
+  "downgraded": 0
+ }
+}
