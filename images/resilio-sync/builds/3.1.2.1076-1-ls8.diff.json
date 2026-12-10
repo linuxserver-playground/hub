@@ -1,0 +1,178 @@
+{
+ "image": "resilio-sync",
+ "branch": "master",
+ "tag": "3.1.2.1076-1-ls8",
+ "previous_tag": "3.1.2.1076-1-ls7",
+ "classification": "base",
+ "reasons": [
+  "base image digest changed",
+  "packages changed",
+  "1 commit (23d616e → bbae587): the pipeline's own package table update"
+ ],
+ "upstream": {
+  "from": "3.1.2.1076-1",
+  "to": "3.1.2.1076-1",
+  "changed": false
+ },
+ "commit": {
+  "from": "23d616eb5ecd4a4b437b934e6870e10458e471e8",
+  "to": "bbae587871d89a489a0977dfe2a9b07e26b50484",
+  "changed": true,
+  "compare_url": "https://github.com/linuxserver-playground/docker-resilio-sync/compare/23d616eb5ecd4a4b437b934e6870e10458e471e8...bbae587871d89a489a0977dfe2a9b07e26b50484",
+  "commits": [
+   {
+    "sha": "bbae587871d89a489a0977dfe2a9b07e26b50484",
+    "subject": "Update package versions [skip ci]",
+    "author": {
+     "name": "github-actions[bot]",
+     "login": "github-actions[bot]"
+    },
+    "date": "2026-11-25T06:06:10Z",
+    "url": "https://github.com/linuxserver-playground/docker-resilio-sync/commit/bbae587871d89a489a0977dfe2a9b07e26b50484",
+    "bot": true
+   }
+  ],
+  "count": 1,
+  "truncated": false,
+  "areas": {
+   "packages": 1
+  }
+ },
+ "trigger": "packages",
+ "base": {
+  "from": {
+   "family": "ubuntu",
+   "image": "ghcr.io/linuxserver-playground/baseimage-ubuntu:noble",
+   "digest": "sha256:f38c17bd15a443d883659d547f45893ebfb7d4fdc3f2ca16c7684207992215f0"
+  },
+  "to": {
+   "family": "ubuntu",
+   "image": "ghcr.io/linuxserver-playground/baseimage-ubuntu:noble",
+   "digest": "sha256:374d3847b20b756d9d22654e4d473c804aa122469cbf131af3e23c225f5d9ff9"
+  },
+  "changed": true
+ },
+ "size": {
+  "amd64": {
+   "from": 70468090,
+   "to": 63698155,
+   "delta": -6769935
+  },
+  "arm64": {
+   "from": 69635974,
+   "to": 63095118,
+   "delta": -6540856
+  }
+ },
+ "config": {
+  "env": {
+   "added": [],
+   "removed": [],
+   "changed": []
+  },
+  "exposed_ports": {
+   "added": [],
+   "removed": []
+  },
+  "volumes": {
+   "added": [],
+   "removed": []
+  }
+ },
+ "dockerfile": {
+  "amd64": "",
+  "arm64": ""
+ },
+ "packages": {
+  "amd64": {
+   "deb": {
+    "added": [],
+    "removed": [],
+    "upgraded": [
+     {
+      "name": "libsqlite3-0",
+      "from": "3.45.1-1ubuntu2.9",
+      "to": "3.45.1-1ubuntu2.11",
+      "purl": "pkg:deb/ubuntu/libsqlite3-0@3.45.1-1ubuntu2.11?arch=amd64&distro=ubuntu-24.04&upstream=sqlite3"
+     },
+     {
+      "name": "libssh-4",
+      "from": "0.10.6-2ubuntu0.5",
+      "to": "0.10.6-2ubuntu0.6",
+      "purl": "pkg:deb/ubuntu/libssh-4@0.10.6-2ubuntu0.6?arch=amd64&distro=ubuntu-24.04&upstream=libssh"
+     },
+     {
+      "name": "tzdata",
+      "from": "2026e-0ubuntu0.24.04.1",
+      "to": "2026f-0ubuntu0.24.04.1",
+      "purl": "pkg:deb/ubuntu/tzdata@2026f-0ubuntu0.24.04.1?arch=all&distro=ubuntu-24.04"
+     }
+    ],
+    "downgraded": []
+   }
+  },
+  "arm64": {
+   "deb": {
+    "added": [],
+    "removed": [],
+    "upgraded": [
+     {
+      "name": "krb5-locales",
+      "from": "1.20.1-6ubuntu2.10",
+      "to": "1.20.1-6ubuntu2.12",
+      "purl": "pkg:deb/ubuntu/krb5-locales@1.20.1-6ubuntu2.12?arch=all&distro=ubuntu-24.04&upstream=krb5"
+     },
+     {
+      "name": "libgssapi-krb5-2",
+      "from": "1.20.1-6ubuntu2.10",
+      "to": "1.20.1-6ubuntu2.12",
+      "purl": "pkg:deb/ubuntu/libgssapi-krb5-2@1.20.1-6ubuntu2.12?arch=arm64&distro=ubuntu-24.04&upstream=krb5"
+     },
+     {
+      "name": "libk5crypto3",
+      "from": "1.20.1-6ubuntu2.10",
+      "to": "1.20.1-6ubuntu2.12",
+      "purl": "pkg:deb/ubuntu/libk5crypto3@1.20.1-6ubuntu2.12?arch=arm64&distro=ubuntu-24.04&upstream=krb5"
+     },
+     {
+      "name": "libkrb5-3",
+      "from": "1.20.1-6ubuntu2.10",
+      "to": "1.20.1-6ubuntu2.12",
+      "purl": "pkg:deb/ubuntu/libkrb5-3@1.20.1-6ubuntu2.12?arch=arm64&distro=ubuntu-24.04&upstream=krb5"
+     },
+     {
+      "name": "libkrb5support0",
+      "from": "1.20.1-6ubuntu2.10",
+      "to": "1.20.1-6ubuntu2.12",
+      "purl": "pkg:deb/ubuntu/libkrb5support0@1.20.1-6ubuntu2.12?arch=arm64&distro=ubuntu-24.04&upstream=krb5"
+     },
+     {
+      "name": "libsqlite3-0",
+      "from": "3.45.1-1ubuntu2.9",
+      "to": "3.45.1-1ubuntu2.11",
+      "purl": "pkg:deb/ubuntu/libsqlite3-0@3.45.1-1ubuntu2.11?arch=arm64&distro=ubuntu-24.04&upstream=sqlite3"
+     },
+     {
+      "name": "libssh-4",
+      "from": "0.10.6-2ubuntu0.5",
+      "to": "0.10.6-2ubuntu0.6",
+      "purl": "pkg:deb/ubuntu/libssh-4@0.10.6-2ubuntu0.6?arch=arm64&distro=ubuntu-24.04&upstream=libssh"
+     },
+     {
+      "name": "tzdata",
+      "from": "2026e-0ubuntu0.24.04.1",
+      "to": "2026f-0ubuntu0.24.04.1",
+      "purl": "pkg:deb/ubuntu/tzdata@2026f-0ubuntu0.24.04.1?arch=all&distro=ubuntu-24.04"
+     }
+    ],
+    "downgraded": []
+   }
+  }
+ },
+ "totals": {
+  "added": 0,
+  "removed": 0,
+  "upgraded": 11,
+  "downgraded": 0
+ }
+}

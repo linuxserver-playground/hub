@@ -1,0 +1,177 @@
+{
+ "image": "telegram",
+ "branch": "master",
+ "tag": "7.4.7-ls18",
+ "previous_tag": "7.4.7-ls17",
+ "classification": "packages",
+ "reasons": [
+  "packages changed",
+  "1 commit (7c18954 → 212b6d1): the pipeline's own package table update"
+ ],
+ "upstream": {
+  "from": "7.4.7",
+  "to": "7.4.7",
+  "changed": false
+ },
+ "commit": {
+  "from": "7c1895448e7df7364da65ced154ff7e59025bc6b",
+  "to": "212b6d1e9f7c0a4ed6af7c8385c10eb765eac285",
+  "changed": true,
+  "compare_url": "https://github.com/linuxserver-playground/docker-telegram/compare/7c1895448e7df7364da65ced154ff7e59025bc6b...212b6d1e9f7c0a4ed6af7c8385c10eb765eac285",
+  "commits": [
+   {
+    "sha": "212b6d1e9f7c0a4ed6af7c8385c10eb765eac285",
+    "subject": "Update package versions [skip ci]",
+    "author": {
+     "name": "github-actions[bot]",
+     "login": "github-actions[bot]"
+    },
+    "date": "2026-11-28T03:53:41Z",
+    "url": "https://github.com/linuxserver-playground/docker-telegram/commit/212b6d1e9f7c0a4ed6af7c8385c10eb765eac285",
+    "bot": true
+   }
+  ],
+  "count": 1,
+  "truncated": false,
+  "areas": {
+   "packages": 1
+  }
+ },
+ "trigger": "packages",
+ "base": {
+  "from": {
+   "family": "selkies",
+   "image": "ghcr.io/linuxserver-playground/baseimage-selkies:arch",
+   "digest": "sha256:1aa9d0c8e46a1f22442045ef89af17c3f4a47fafcdebc1e6cebcda8b1511e6c6"
+  },
+  "to": {
+   "family": "selkies",
+   "image": "ghcr.io/linuxserver-playground/baseimage-selkies:arch",
+   "digest": "sha256:1aa9d0c8e46a1f22442045ef89af17c3f4a47fafcdebc1e6cebcda8b1511e6c6"
+  },
+  "changed": false
+ },
+ "size": {
+  "amd64": {
+   "from": 1708595551,
+   "to": 1710773918,
+   "delta": 2178367
+  },
+  "arm64": {
+   "from": 1768606976,
+   "to": 1773091130,
+   "delta": 4484154
+  }
+ },
+ "config": {
+  "env": {
+   "added": [],
+   "removed": [],
+   "changed": []
+  },
+  "exposed_ports": {
+   "added": [],
+   "removed": []
+  },
+  "volumes": {
+   "added": [],
+   "removed": []
+  }
+ },
+ "dockerfile": {
+  "amd64": "",
+  "arm64": ""
+ },
+ "packages": {
+  "amd64": {
+   "alpm": {
+    "added": [
+     {
+      "name": "cjson",
+      "version": "1.7.19-1",
+      "purl": "pkg:alpm/arch/cjson@1.7.19-1?arch=x86_64&distro=arch-rolling&upstream=cjson"
+     },
+     {
+      "name": "libmicrohttpd",
+      "version": "1.0.11-1",
+      "purl": "pkg:alpm/arch/libmicrohttpd@1.0.11-1?arch=x86_64&distro=arch-rolling&upstream=libmicrohttpd"
+     },
+     {
+      "name": "librist",
+      "version": "0.2.20-1",
+      "purl": "pkg:alpm/arch/librist@0.2.20-1?arch=x86_64&distro=arch-rolling&upstream=librist"
+     },
+     {
+      "name": "mbedtls3",
+      "version": "3.6.7-1",
+      "purl": "pkg:alpm/arch/mbedtls3@3.6.7-1?arch=x86_64&distro=arch-rolling&upstream=mbedtls3"
+     }
+    ],
+    "removed": [],
+    "upgraded": [
+     {
+      "name": "chromium",
+      "from": "158.0.8127.88-1",
+      "to": "158.0.8127.88-2",
+      "purl": "pkg:alpm/arch/chromium@158.0.8127.88-2?arch=x86_64&distro=arch-rolling&upstream=chromium"
+     },
+     {
+      "name": "ffmpeg",
+      "from": "2:9.1-1",
+      "to": "2:9.1-2",
+      "purl": "pkg:alpm/arch/ffmpeg@2%3A9.1-2?arch=x86_64&distro=arch-rolling&upstream=ffmpeg"
+     }
+    ],
+    "downgraded": []
+   }
+  },
+  "arm64": {
+   "alpm": {
+    "added": [
+     {
+      "name": "cjson",
+      "version": "1.7.19-1",
+      "purl": null
+     },
+     {
+      "name": "libmicrohttpd",
+      "version": "1.0.11-1",
+      "purl": null
+     },
+     {
+      "name": "librist",
+      "version": "0.2.20-1",
+      "purl": null
+     },
+     {
+      "name": "mbedtls3",
+      "version": "3.6.7-1",
+      "purl": null
+     }
+    ],
+    "removed": [],
+    "upgraded": [
+     {
+      "name": "chromium",
+      "from": "158.0.8127.88-1",
+      "to": "158.0.8127.88-2",
+      "purl": null
+     },
+     {
+      "name": "ffmpeg",
+      "from": "2:9.1-1",
+      "to": "2:9.1-2",
+      "purl": null
+     }
+    ],
+    "downgraded": []
+   }
+  }
+ },
+ "totals": {
+  "added": 8,
+  "removed": 0,
+  "upgraded": 4,
+  "downgraded": 0
+ }
+}
