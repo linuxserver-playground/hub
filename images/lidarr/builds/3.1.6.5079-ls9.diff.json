@@ -1,0 +1,135 @@
+{
+ "image": "lidarr",
+ "branch": "master",
+ "tag": "3.1.6.5079-ls9",
+ "previous_tag": "3.1.6.5079-ls8",
+ "classification": "packages",
+ "reasons": [
+  "packages changed",
+  "1 commit (556f244 → 0cae995): the pipeline's own package table update"
+ ],
+ "upstream": {
+  "from": "3.1.6.5079",
+  "to": "3.1.6.5079",
+  "changed": false
+ },
+ "commit": {
+  "from": "556f24458bf330d2d8312a485c73a70b10fb0838",
+  "to": "0cae9954d00a2cd96844d2f6674d70848cb40c84",
+  "changed": true,
+  "compare_url": "https://github.com/linuxserver-playground/docker-lidarr/compare/556f24458bf330d2d8312a485c73a70b10fb0838...0cae9954d00a2cd96844d2f6674d70848cb40c84",
+  "commits": [
+   {
+    "sha": "0cae9954d00a2cd96844d2f6674d70848cb40c84",
+    "subject": "Update package versions [skip ci]",
+    "author": {
+     "name": "github-actions[bot]",
+     "login": "github-actions[bot]"
+    },
+    "date": "2026-11-25T18:55:12Z",
+    "url": "https://github.com/linuxserver-playground/docker-lidarr/commit/0cae9954d00a2cd96844d2f6674d70848cb40c84",
+    "bot": true
+   }
+  ],
+  "count": 1,
+  "truncated": false,
+  "areas": {
+   "packages": 1
+  }
+ },
+ "trigger": "packages",
+ "base": {
+  "from": {
+   "family": "alpine",
+   "image": "ghcr.io/linuxserver-playground/baseimage-alpine:3.24",
+   "digest": "sha256:9c7d0c9a503ff7deddf92621de1b54f0a04ebbfec481cc96844d09b53e04fde3"
+  },
+  "to": {
+   "family": "alpine",
+   "image": "ghcr.io/linuxserver-playground/baseimage-alpine:3.24",
+   "digest": "sha256:9c7d0c9a503ff7deddf92621de1b54f0a04ebbfec481cc96844d09b53e04fde3"
+  },
+  "changed": false
+ },
+ "size": {
+  "amd64": {
+   "from": 121292523,
+   "to": 121294279,
+   "delta": 1756
+  },
+  "arm64": {
+   "from": 116950533,
+   "to": 116951478,
+   "delta": 945
+  }
+ },
+ "config": {
+  "env": {
+   "added": [],
+   "removed": [],
+   "changed": []
+  },
+  "exposed_ports": {
+   "added": [],
+   "removed": []
+  },
+  "volumes": {
+   "added": [],
+   "removed": []
+  }
+ },
+ "dockerfile": {
+  "amd64": "",
+  "arm64": ""
+ },
+ "packages": {
+  "amd64": {
+   "apk": {
+    "added": [],
+    "removed": [],
+    "upgraded": [
+     {
+      "name": "libffi",
+      "from": "3.8.1-r0",
+      "to": "3.8.2-r0",
+      "purl": "pkg:apk/alpine/libffi@3.8.2-r0?arch=x86_64&distro=alpine-3.24.4"
+     },
+     {
+      "name": "libxml2",
+      "from": "2.13.9-r3",
+      "to": "2.13.9-r5",
+      "purl": "pkg:apk/alpine/libxml2@2.13.9-r5?arch=x86_64&distro=alpine-3.24.4"
+     }
+    ],
+    "downgraded": []
+   }
+  },
+  "arm64": {
+   "apk": {
+    "added": [],
+    "removed": [],
+    "upgraded": [
+     {
+      "name": "libffi",
+      "from": "3.8.1-r0",
+      "to": "3.8.2-r0",
+      "purl": "pkg:apk/alpine/libffi@3.8.2-r0?arch=aarch64&distro=alpine-3.24.4"
+     },
+     {
+      "name": "libxml2",
+      "from": "2.13.9-r3",
+      "to": "2.13.9-r5",
+      "purl": "pkg:apk/alpine/libxml2@2.13.9-r5?arch=aarch64&distro=alpine-3.24.4"
+     }
+    ],
+    "downgraded": []
+   }
+  }
+ },
+ "totals": {
+  "added": 0,
+  "removed": 0,
+  "upgraded": 4,
+  "downgraded": 0
+ }
+}
