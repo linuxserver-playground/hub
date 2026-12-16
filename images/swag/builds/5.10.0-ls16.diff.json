@@ -1,0 +1,537 @@
+{
+ "image": "swag",
+ "branch": "master",
+ "tag": "5.10.0-ls16",
+ "previous_tag": "5.10.0-ls15",
+ "classification": "base",
+ "reasons": [
+  "base image digest changed",
+  "packages changed",
+  "1 commit (9e5c5bb → 59f93e6): the pipeline's own package table update"
+ ],
+ "upstream": {
+  "from": "5.10.0",
+  "to": "5.10.0",
+  "changed": false
+ },
+ "commit": {
+  "from": "9e5c5bbf5a7a7fa5903602a03ba8efd18dfd0fc8",
+  "to": "59f93e6b9cc32dd5dc560ff1b66223201caaff99",
+  "changed": true,
+  "compare_url": "https://github.com/linuxserver-playground/docker-swag/compare/9e5c5bbf5a7a7fa5903602a03ba8efd18dfd0fc8...59f93e6b9cc32dd5dc560ff1b66223201caaff99",
+  "commits": [
+   {
+    "sha": "59f93e6b9cc32dd5dc560ff1b66223201caaff99",
+    "subject": "Update package versions [skip ci]",
+    "author": {
+     "name": "github-actions[bot]",
+     "login": "github-actions[bot]"
+    },
+    "date": "2026-11-25T02:50:32Z",
+    "url": "https://github.com/linuxserver-playground/docker-swag/commit/59f93e6b9cc32dd5dc560ff1b66223201caaff99",
+    "bot": true
+   }
+  ],
+  "count": 1,
+  "truncated": false,
+  "areas": {
+   "packages": 1
+  }
+ },
+ "trigger": "packages",
+ "base": {
+  "from": {
+   "family": "alpine-nginx",
+   "image": "ghcr.io/linuxserver-playground/baseimage-alpine-nginx:3.24",
+   "digest": "sha256:90e1d9b01158670ba81c54855c51233dcd82129a723a24f5e922ac4b452f56be"
+  },
+  "to": {
+   "family": "alpine-nginx",
+   "image": "ghcr.io/linuxserver-playground/baseimage-alpine-nginx:3.24",
+   "digest": "sha256:c1438e54e6efb49c63066eac58a9eba1c26118bad1509a32ed81b55e3701f85d"
+  },
+  "changed": true
+ },
+ "size": {
+  "amd64": {
+   "from": 163083606,
+   "to": 163068097,
+   "delta": -15509
+  },
+  "arm64": {
+   "from": 163122698,
+   "to": 163106758,
+   "delta": -15940
+  }
+ },
+ "config": {
+  "env": {
+   "added": [],
+   "removed": [],
+   "changed": []
+  },
+  "exposed_ports": {
+   "added": [],
+   "removed": []
+  },
+  "volumes": {
+   "added": [],
+   "removed": []
+  }
+ },
+ "dockerfile": {
+  "amd64": "",
+  "arm64": ""
+ },
+ "packages": {
+  "amd64": {
+   "apk": {
+    "added": [],
+    "removed": [],
+    "upgraded": [
+     {
+      "name": "libexpat",
+      "from": "2.10.0-r0",
+      "to": "2.11.0-r0",
+      "purl": "pkg:apk/alpine/libexpat@2.11.0-r0?arch=x86_64&distro=alpine-3.24.4&upstream=expat"
+     },
+     {
+      "name": "libffi",
+      "from": "3.8.1-r0",
+      "to": "3.8.2-r0",
+      "purl": "pkg:apk/alpine/libffi@3.8.2-r0?arch=x86_64&distro=alpine-3.24.4"
+     },
+     {
+      "name": "libxml2",
+      "from": "2.13.9-r3",
+      "to": "2.13.9-r5",
+      "purl": "pkg:apk/alpine/libxml2@2.13.9-r5?arch=x86_64&distro=alpine-3.24.4"
+     },
+     {
+      "name": "nginx",
+      "from": "1.30.7-r0",
+      "to": "1.30.8-r0",
+      "purl": "pkg:apk/alpine/nginx@1.30.8-r0?arch=x86_64&distro=alpine-3.24.4"
+     },
+     {
+      "name": "nginx-mod-devel-kit",
+      "from": "1.30.7-r0",
+      "to": "1.30.8-r0",
+      "purl": "pkg:apk/alpine/nginx-mod-devel-kit@1.30.8-r0?arch=x86_64&distro=alpine-3.24.4&upstream=nginx"
+     },
+     {
+      "name": "nginx-mod-http-brotli",
+      "from": "1.30.7-r0",
+      "to": "1.30.8-r0",
+      "purl": "pkg:apk/alpine/nginx-mod-http-brotli@1.30.8-r0?arch=x86_64&distro=alpine-3.24.4&upstream=nginx"
+     },
+     {
+      "name": "nginx-mod-http-dav-ext",
+      "from": "1.30.7-r0",
+      "to": "1.30.8-r0",
+      "purl": "pkg:apk/alpine/nginx-mod-http-dav-ext@1.30.8-r0?arch=x86_64&distro=alpine-3.24.4&upstream=nginx"
+     },
+     {
+      "name": "nginx-mod-http-echo",
+      "from": "1.30.7-r0",
+      "to": "1.30.8-r0",
+      "purl": "pkg:apk/alpine/nginx-mod-http-echo@1.30.8-r0?arch=x86_64&distro=alpine-3.24.4&upstream=nginx"
+     },
+     {
+      "name": "nginx-mod-http-fancyindex",
+      "from": "1.30.7-r0",
+      "to": "1.30.8-r0",
+      "purl": "pkg:apk/alpine/nginx-mod-http-fancyindex@1.30.8-r0?arch=x86_64&distro=alpine-3.24.4&upstream=nginx"
+     },
+     {
+      "name": "nginx-mod-http-geoip2",
+      "from": "1.30.7-r0",
+      "to": "1.30.8-r0",
+      "purl": "pkg:apk/alpine/nginx-mod-http-geoip2@1.30.8-r0?arch=x86_64&distro=alpine-3.24.4&upstream=nginx"
+     },
+     {
+      "name": "nginx-mod-http-headers-more",
+      "from": "1.30.7-r0",
+      "to": "1.30.8-r0",
+      "purl": "pkg:apk/alpine/nginx-mod-http-headers-more@1.30.8-r0?arch=x86_64&distro=alpine-3.24.4&upstream=nginx"
+     },
+     {
+      "name": "nginx-mod-http-image-filter",
+      "from": "1.30.7-r0",
+      "to": "1.30.8-r0",
+      "purl": "pkg:apk/alpine/nginx-mod-http-image-filter@1.30.8-r0?arch=x86_64&distro=alpine-3.24.4&upstream=nginx"
+     },
+     {
+      "name": "nginx-mod-http-perl",
+      "from": "1.30.7-r0",
+      "to": "1.30.8-r0",
+      "purl": "pkg:apk/alpine/nginx-mod-http-perl@1.30.8-r0?arch=x86_64&distro=alpine-3.24.4&upstream=nginx"
+     },
+     {
+      "name": "nginx-mod-http-redis2",
+      "from": "1.30.7-r0",
+      "to": "1.30.8-r0",
+      "purl": "pkg:apk/alpine/nginx-mod-http-redis2@1.30.8-r0?arch=x86_64&distro=alpine-3.24.4&upstream=nginx"
+     },
+     {
+      "name": "nginx-mod-http-set-misc",
+      "from": "1.30.7-r0",
+      "to": "1.30.8-r0",
+      "purl": "pkg:apk/alpine/nginx-mod-http-set-misc@1.30.8-r0?arch=x86_64&distro=alpine-3.24.4&upstream=nginx"
+     },
+     {
+      "name": "nginx-mod-http-upload-progress",
+      "from": "1.30.7-r0",
+      "to": "1.30.8-r0",
+      "purl": "pkg:apk/alpine/nginx-mod-http-upload-progress@1.30.8-r0?arch=x86_64&distro=alpine-3.24.4&upstream=nginx"
+     },
+     {
+      "name": "nginx-mod-http-xslt-filter",
+      "from": "1.30.7-r0",
+      "to": "1.30.8-r0",
+      "purl": "pkg:apk/alpine/nginx-mod-http-xslt-filter@1.30.8-r0?arch=x86_64&distro=alpine-3.24.4&upstream=nginx"
+     },
+     {
+      "name": "nginx-mod-mail",
+      "from": "1.30.7-r0",
+      "to": "1.30.8-r0",
+      "purl": "pkg:apk/alpine/nginx-mod-mail@1.30.8-r0?arch=x86_64&distro=alpine-3.24.4&upstream=nginx"
+     },
+     {
+      "name": "nginx-mod-rtmp",
+      "from": "1.30.7-r0",
+      "to": "1.30.8-r0",
+      "purl": "pkg:apk/alpine/nginx-mod-rtmp@1.30.8-r0?arch=x86_64&distro=alpine-3.24.4&upstream=nginx"
+     },
+     {
+      "name": "nginx-mod-stream",
+      "from": "1.30.7-r0",
+      "to": "1.30.8-r0",
+      "purl": "pkg:apk/alpine/nginx-mod-stream@1.30.8-r0?arch=x86_64&distro=alpine-3.24.4&upstream=nginx"
+     },
+     {
+      "name": "nginx-mod-stream-geoip2",
+      "from": "1.30.7-r0",
+      "to": "1.30.8-r0",
+      "purl": "pkg:apk/alpine/nginx-mod-stream-geoip2@1.30.8-r0?arch=x86_64&distro=alpine-3.24.4&upstream=nginx"
+     },
+     {
+      "name": "nginx-vim",
+      "from": "1.30.7-r0",
+      "to": "1.30.8-r0",
+      "purl": "pkg:apk/alpine/nginx-vim@1.30.8-r0?arch=x86_64&distro=alpine-3.24.4&upstream=nginx"
+     },
+     {
+      "name": "shadow",
+      "from": "4.18.0-r1",
+      "to": "4.20.4-r0",
+      "purl": "pkg:apk/alpine/shadow@4.20.4-r0?arch=x86_64&distro=alpine-3.24.4"
+     },
+     {
+      "name": "zstd-libs",
+      "from": "1.5.7-r2",
+      "to": "1.6.0-r1",
+      "purl": "pkg:apk/alpine/zstd-libs@1.6.0-r1?arch=x86_64&distro=alpine-3.24.4&upstream=zstd"
+     }
+    ],
+    "downgraded": []
+   },
+   "cpan": {
+    "added": [],
+    "removed": [],
+    "upgraded": [
+     {
+      "name": "nginx",
+      "from": "1.30.7",
+      "to": "1.30.8",
+      "purl": "pkg:cpan/nginx@1.30.8"
+     }
+    ],
+    "downgraded": []
+   },
+   "python": {
+    "added": [],
+    "removed": [],
+    "upgraded": [
+     {
+      "name": "boto3",
+      "from": "1.44.11",
+      "to": "1.44.13",
+      "purl": "pkg:pypi/boto3@1.44.13"
+     },
+     {
+      "name": "botocore",
+      "from": "1.44.11",
+      "to": "1.44.13",
+      "purl": "pkg:pypi/botocore@1.44.13"
+     },
+     {
+      "name": "filelock",
+      "from": "4.3.1",
+      "to": "4.3.2",
+      "purl": "pkg:pypi/filelock@4.3.2"
+     },
+     {
+      "name": "httpx",
+      "from": "0.28.1",
+      "to": "0.29.0",
+      "purl": "pkg:pypi/httpx@0.29.0"
+     },
+     {
+      "name": "lxml",
+      "from": "6.1.3",
+      "to": "6.2.0",
+      "purl": "pkg:pypi/lxml@6.2.0"
+     },
+     {
+      "name": "pyotp",
+      "from": "2.12.1",
+      "to": "2.12.2",
+      "purl": "pkg:pypi/pyotp@2.12.2"
+     },
+     {
+      "name": "pyrfc3339",
+      "from": "2.1.1",
+      "to": "2.1.2",
+      "purl": "pkg:pypi/pyrfc3339@2.1.2"
+     }
+    ],
+    "downgraded": []
+   }
+  },
+  "arm64": {
+   "apk": {
+    "added": [],
+    "removed": [],
+    "upgraded": [
+     {
+      "name": "libexpat",
+      "from": "2.10.0-r0",
+      "to": "2.11.0-r0",
+      "purl": "pkg:apk/alpine/libexpat@2.11.0-r0?arch=aarch64&distro=alpine-3.24.4&upstream=expat"
+     },
+     {
+      "name": "libffi",
+      "from": "3.8.1-r0",
+      "to": "3.8.2-r0",
+      "purl": "pkg:apk/alpine/libffi@3.8.2-r0?arch=aarch64&distro=alpine-3.24.4"
+     },
+     {
+      "name": "libxml2",
+      "from": "2.13.9-r3",
+      "to": "2.13.9-r5",
+      "purl": "pkg:apk/alpine/libxml2@2.13.9-r5?arch=aarch64&distro=alpine-3.24.4"
+     },
+     {
+      "name": "nginx",
+      "from": "1.30.7-r0",
+      "to": "1.30.8-r0",
+      "purl": "pkg:apk/alpine/nginx@1.30.8-r0?arch=aarch64&distro=alpine-3.24.4"
+     },
+     {
+      "name": "nginx-mod-devel-kit",
+      "from": "1.30.7-r0",
+      "to": "1.30.8-r0",
+      "purl": "pkg:apk/alpine/nginx-mod-devel-kit@1.30.8-r0?arch=aarch64&distro=alpine-3.24.4&upstream=nginx"
+     },
+     {
+      "name": "nginx-mod-http-brotli",
+      "from": "1.30.7-r0",
+      "to": "1.30.8-r0",
+      "purl": "pkg:apk/alpine/nginx-mod-http-brotli@1.30.8-r0?arch=aarch64&distro=alpine-3.24.4&upstream=nginx"
+     },
+     {
+      "name": "nginx-mod-http-dav-ext",
+      "from": "1.30.7-r0",
+      "to": "1.30.8-r0",
+      "purl": "pkg:apk/alpine/nginx-mod-http-dav-ext@1.30.8-r0?arch=aarch64&distro=alpine-3.24.4&upstream=nginx"
+     },
+     {
+      "name": "nginx-mod-http-echo",
+      "from": "1.30.7-r0",
+      "to": "1.30.8-r0",
+      "purl": "pkg:apk/alpine/nginx-mod-http-echo@1.30.8-r0?arch=aarch64&distro=alpine-3.24.4&upstream=nginx"
+     },
+     {
+      "name": "nginx-mod-http-fancyindex",
+      "from": "1.30.7-r0",
+      "to": "1.30.8-r0",
+      "purl": "pkg:apk/alpine/nginx-mod-http-fancyindex@1.30.8-r0?arch=aarch64&distro=alpine-3.24.4&upstream=nginx"
+     },
+     {
+      "name": "nginx-mod-http-geoip2",
+      "from": "1.30.7-r0",
+      "to": "1.30.8-r0",
+      "purl": "pkg:apk/alpine/nginx-mod-http-geoip2@1.30.8-r0?arch=aarch64&distro=alpine-3.24.4&upstream=nginx"
+     },
+     {
+      "name": "nginx-mod-http-headers-more",
+      "from": "1.30.7-r0",
+      "to": "1.30.8-r0",
+      "purl": "pkg:apk/alpine/nginx-mod-http-headers-more@1.30.8-r0?arch=aarch64&distro=alpine-3.24.4&upstream=nginx"
+     },
+     {
+      "name": "nginx-mod-http-image-filter",
+      "from": "1.30.7-r0",
+      "to": "1.30.8-r0",
+      "purl": "pkg:apk/alpine/nginx-mod-http-image-filter@1.30.8-r0?arch=aarch64&distro=alpine-3.24.4&upstream=nginx"
+     },
+     {
+      "name": "nginx-mod-http-perl",
+      "from": "1.30.7-r0",
+      "to": "1.30.8-r0",
+      "purl": "pkg:apk/alpine/nginx-mod-http-perl@1.30.8-r0?arch=aarch64&distro=alpine-3.24.4&upstream=nginx"
+     },
+     {
+      "name": "nginx-mod-http-redis2",
+      "from": "1.30.7-r0",
+      "to": "1.30.8-r0",
+      "purl": "pkg:apk/alpine/nginx-mod-http-redis2@1.30.8-r0?arch=aarch64&distro=alpine-3.24.4&upstream=nginx"
+     },
+     {
+      "name": "nginx-mod-http-set-misc",
+      "from": "1.30.7-r0",
+      "to": "1.30.8-r0",
+      "purl": "pkg:apk/alpine/nginx-mod-http-set-misc@1.30.8-r0?arch=aarch64&distro=alpine-3.24.4&upstream=nginx"
+     },
+     {
+      "name": "nginx-mod-http-upload-progress",
+      "from": "1.30.7-r0",
+      "to": "1.30.8-r0",
+      "purl": "pkg:apk/alpine/nginx-mod-http-upload-progress@1.30.8-r0?arch=aarch64&distro=alpine-3.24.4&upstream=nginx"
+     },
+     {
+      "name": "nginx-mod-http-xslt-filter",
+      "from": "1.30.7-r0",
+      "to": "1.30.8-r0",
+      "purl": "pkg:apk/alpine/nginx-mod-http-xslt-filter@1.30.8-r0?arch=aarch64&distro=alpine-3.24.4&upstream=nginx"
+     },
+     {
+      "name": "nginx-mod-mail",
+      "from": "1.30.7-r0",
+      "to": "1.30.8-r0",
+      "purl": "pkg:apk/alpine/nginx-mod-mail@1.30.8-r0?arch=aarch64&distro=alpine-3.24.4&upstream=nginx"
+     },
+     {
+      "name": "nginx-mod-rtmp",
+      "from": "1.30.7-r0",
+      "to": "1.30.8-r0",
+      "purl": "pkg:apk/alpine/nginx-mod-rtmp@1.30.8-r0?arch=aarch64&distro=alpine-3.24.4&upstream=nginx"
+     },
+     {
+      "name": "nginx-mod-stream",
+      "from": "1.30.7-r0",
+      "to": "1.30.8-r0",
+      "purl": "pkg:apk/alpine/nginx-mod-stream@1.30.8-r0?arch=aarch64&distro=alpine-3.24.4&upstream=nginx"
+     },
+     {
+      "name": "nginx-mod-stream-geoip2",
+      "from": "1.30.7-r0",
+      "to": "1.30.8-r0",
+      "purl": "pkg:apk/alpine/nginx-mod-stream-geoip2@1.30.8-r0?arch=aarch64&distro=alpine-3.24.4&upstream=nginx"
+     },
+     {
+      "name": "nginx-vim",
+      "from": "1.30.7-r0",
+      "to": "1.30.8-r0",
+      "purl": "pkg:apk/alpine/nginx-vim@1.30.8-r0?arch=aarch64&distro=alpine-3.24.4&upstream=nginx"
+     },
+     {
+      "name": "shadow",
+      "from": "4.18.0-r1",
+      "to": "4.20.4-r0",
+      "purl": "pkg:apk/alpine/shadow@4.20.4-r0?arch=aarch64&distro=alpine-3.24.4"
+     },
+     {
+      "name": "zstd-libs",
+      "from": "1.5.7-r2",
+      "to": "1.6.0-r1",
+      "purl": "pkg:apk/alpine/zstd-libs@1.6.0-r1?arch=aarch64&distro=alpine-3.24.4&upstream=zstd"
+     }
+    ],
+    "downgraded": []
+   },
+   "cpan": {
+    "added": [],
+    "removed": [],
+    "upgraded": [
+     {
+      "name": "nginx",
+      "from": "1.30.7",
+      "to": "1.30.8",
+      "purl": "pkg:cpan/nginx@1.30.8"
+     }
+    ],
+    "downgraded": []
+   },
+   "php-composer": {
+    "added": [],
+    "removed": [],
+    "upgraded": [
+     {
+      "name": "composer",
+      "from": "2.11.2",
+      "to": "2.11.3",
+      "purl": "pkg:generic/composer@2.11.3"
+     }
+    ],
+    "downgraded": []
+   },
+   "python": {
+    "added": [],
+    "removed": [],
+    "upgraded": [
+     {
+      "name": "boto3",
+      "from": "1.44.11",
+      "to": "1.44.13",
+      "purl": "pkg:pypi/boto3@1.44.13"
+     },
+     {
+      "name": "botocore",
+      "from": "1.44.11",
+      "to": "1.44.13",
+      "purl": "pkg:pypi/botocore@1.44.13"
+     },
+     {
+      "name": "filelock",
+      "from": "4.3.1",
+      "to": "4.3.2",
+      "purl": "pkg:pypi/filelock@4.3.2"
+     },
+     {
+      "name": "httpx",
+      "from": "0.28.1",
+      "to": "0.29.0",
+      "purl": "pkg:pypi/httpx@0.29.0"
+     },
+     {
+      "name": "lxml",
+      "from": "6.1.3",
+      "to": "6.2.0",
+      "purl": "pkg:pypi/lxml@6.2.0"
+     },
+     {
+      "name": "pyotp",
+      "from": "2.12.1",
+      "to": "2.12.2",
+      "purl": "pkg:pypi/pyotp@2.12.2"
+     },
+     {
+      "name": "pyrfc3339",
+      "from": "2.1.1",
+      "to": "2.1.2",
+      "purl": "pkg:pypi/pyrfc3339@2.1.2"
+     }
+    ],
+    "downgraded": []
+   }
+  }
+ },
+ "totals": {
+  "added": 0,
+  "removed": 0,
+  "upgraded": 65,
+  "downgraded": 0
+ }
+}
