@@ -1,0 +1,170 @@
+{
+ "image": "baseimage-ubuntu",
+ "branch": "resolute",
+ "tag": "resolute-0a23d786-ls12",
+ "previous_tag": "resolute-41cff06a-ls11",
+ "classification": "upstream",
+ "reasons": [
+  "package set changed (an os image's version is the hash of package_versions.txt)",
+  "packages changed",
+  "1 commit (b8714c2 → a1e2cc8): the pipeline's own package table update"
+ ],
+ "upstream": {
+  "from": "41cff06a",
+  "to": "0a23d786",
+  "changed": true
+ },
+ "commit": {
+  "from": "b8714c2fd866f783fca973cde8a3524d848aff61",
+  "to": "a1e2cc8c423801aae5d8d7b781a9d4320cbf534b",
+  "changed": true,
+  "compare_url": "https://github.com/linuxserver-playground/docker-baseimage-ubuntu/compare/b8714c2fd866f783fca973cde8a3524d848aff61...a1e2cc8c423801aae5d8d7b781a9d4320cbf534b",
+  "commits": [
+   {
+    "sha": "a1e2cc8c423801aae5d8d7b781a9d4320cbf534b",
+    "subject": "Update package versions [skip ci]",
+    "author": {
+     "name": "github-actions[bot]",
+     "login": "github-actions[bot]"
+    },
+    "date": "2026-11-25T07:30:33Z",
+    "url": "https://github.com/linuxserver-playground/docker-baseimage-ubuntu/commit/a1e2cc8c423801aae5d8d7b781a9d4320cbf534b",
+    "bot": true
+   }
+  ],
+  "count": 1,
+  "truncated": false,
+  "areas": {
+   "packages": 1
+  }
+ },
+ "trigger": "packages",
+ "base": {
+  "from": {
+   "family": "ubuntu",
+   "image": "scratch"
+  },
+  "to": {
+   "family": "ubuntu",
+   "image": "scratch"
+  },
+  "changed": false
+ },
+ "size": {
+  "amd64": {
+   "from": 60930661,
+   "to": 60932798,
+   "delta": 2137
+  },
+  "arm64": {
+   "from": 60445665,
+   "to": 60451113,
+   "delta": 5448
+  }
+ },
+ "config": {
+  "env": {
+   "added": [],
+   "removed": [],
+   "changed": []
+  },
+  "exposed_ports": {
+   "added": [],
+   "removed": []
+  },
+  "volumes": {
+   "added": [],
+   "removed": []
+  }
+ },
+ "dockerfile": {
+  "amd64": "",
+  "arm64": ""
+ },
+ "packages": {
+  "amd64": {
+   "deb": {
+    "added": [],
+    "removed": [],
+    "upgraded": [
+     {
+      "name": "krb5-locales",
+      "from": "1.22.1-2ubuntu4.1",
+      "to": "1.22.1-2ubuntu4.3",
+      "purl": "pkg:deb/ubuntu/krb5-locales@1.22.1-2ubuntu4.3?arch=all&distro=ubuntu-26.04&upstream=krb5"
+     },
+     {
+      "name": "libgssapi-krb5-2",
+      "from": "1.22.1-2ubuntu4.1",
+      "to": "1.22.1-2ubuntu4.3",
+      "purl": "pkg:deb/ubuntu/libgssapi-krb5-2@1.22.1-2ubuntu4.3?arch=amd64&distro=ubuntu-26.04&upstream=krb5"
+     },
+     {
+      "name": "libk5crypto3",
+      "from": "1.22.1-2ubuntu4.1",
+      "to": "1.22.1-2ubuntu4.3",
+      "purl": "pkg:deb/ubuntu/libk5crypto3@1.22.1-2ubuntu4.3?arch=amd64&distro=ubuntu-26.04&upstream=krb5"
+     },
+     {
+      "name": "libkrb5-3",
+      "from": "1.22.1-2ubuntu4.1",
+      "to": "1.22.1-2ubuntu4.3",
+      "purl": "pkg:deb/ubuntu/libkrb5-3@1.22.1-2ubuntu4.3?arch=amd64&distro=ubuntu-26.04&upstream=krb5"
+     },
+     {
+      "name": "libkrb5support0",
+      "from": "1.22.1-2ubuntu4.1",
+      "to": "1.22.1-2ubuntu4.3",
+      "purl": "pkg:deb/ubuntu/libkrb5support0@1.22.1-2ubuntu4.3?arch=amd64&distro=ubuntu-26.04&upstream=krb5"
+     }
+    ],
+    "downgraded": []
+   }
+  },
+  "arm64": {
+   "deb": {
+    "added": [],
+    "removed": [],
+    "upgraded": [
+     {
+      "name": "krb5-locales",
+      "from": "1.22.1-2ubuntu4.1",
+      "to": "1.22.1-2ubuntu4.3",
+      "purl": "pkg:deb/ubuntu/krb5-locales@1.22.1-2ubuntu4.3?arch=all&distro=ubuntu-26.04&upstream=krb5"
+     },
+     {
+      "name": "libgssapi-krb5-2",
+      "from": "1.22.1-2ubuntu4.1",
+      "to": "1.22.1-2ubuntu4.3",
+      "purl": "pkg:deb/ubuntu/libgssapi-krb5-2@1.22.1-2ubuntu4.3?arch=arm64&distro=ubuntu-26.04&upstream=krb5"
+     },
+     {
+      "name": "libk5crypto3",
+      "from": "1.22.1-2ubuntu4.1",
+      "to": "1.22.1-2ubuntu4.3",
+      "purl": "pkg:deb/ubuntu/libk5crypto3@1.22.1-2ubuntu4.3?arch=arm64&distro=ubuntu-26.04&upstream=krb5"
+     },
+     {
+      "name": "libkrb5-3",
+      "from": "1.22.1-2ubuntu4.1",
+      "to": "1.22.1-2ubuntu4.3",
+      "purl": "pkg:deb/ubuntu/libkrb5-3@1.22.1-2ubuntu4.3?arch=arm64&distro=ubuntu-26.04&upstream=krb5"
+     },
+     {
+      "name": "libkrb5support0",
+      "from": "1.22.1-2ubuntu4.1",
+      "to": "1.22.1-2ubuntu4.3",
+      "purl": "pkg:deb/ubuntu/libkrb5support0@1.22.1-2ubuntu4.3?arch=arm64&distro=ubuntu-26.04&upstream=krb5"
+     }
+    ],
+    "downgraded": []
+   }
+  }
+ },
+ "totals": {
+  "added": 0,
+  "removed": 0,
+  "upgraded": 10,
+  "downgraded": 0
+ }
+}
