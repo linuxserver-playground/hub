@@ -1,0 +1,124 @@
+{
+ "image": "nginx",
+ "branch": "master",
+ "tag": "1.30.8-r0-ls14",
+ "previous_tag": "1.30.8-r0-ls13",
+ "classification": "base",
+ "reasons": [
+  "base image digest changed",
+  "packages changed",
+  "1 commit (d5eb2d9 → 9ae4e82): the pipeline's own package table update"
+ ],
+ "upstream": {
+  "from": "1.30.8-r0",
+  "to": "1.30.8-r0",
+  "changed": false
+ },
+ "commit": {
+  "from": "d5eb2d93300909f82969eb5f1feea1550cb6082c",
+  "to": "9ae4e82ff12c2b02a039facc94853a682aa102ab",
+  "changed": true,
+  "compare_url": "https://github.com/linuxserver-playground/docker-nginx/compare/d5eb2d93300909f82969eb5f1feea1550cb6082c...9ae4e82ff12c2b02a039facc94853a682aa102ab",
+  "commits": [
+   {
+    "sha": "9ae4e82ff12c2b02a039facc94853a682aa102ab",
+    "subject": "Update package versions [skip ci]",
+    "author": {
+     "name": "github-actions[bot]",
+     "login": "github-actions[bot]"
+    },
+    "date": "2026-11-25T18:01:04Z",
+    "url": "https://github.com/linuxserver-playground/docker-nginx/commit/9ae4e82ff12c2b02a039facc94853a682aa102ab",
+    "bot": true
+   }
+  ],
+  "count": 1,
+  "truncated": false,
+  "areas": {
+   "packages": 1
+  }
+ },
+ "trigger": "packages",
+ "base": {
+  "from": {
+   "family": "alpine-nginx",
+   "image": "ghcr.io/linuxserver-playground/baseimage-alpine-nginx:3.24",
+   "digest": "sha256:1eb6bab19ab325fdee5349e70ee348496d75c366fa7794a5cf46a266b8c966a0"
+  },
+  "to": {
+   "family": "alpine-nginx",
+   "image": "ghcr.io/linuxserver-playground/baseimage-alpine-nginx:3.24",
+   "digest": "sha256:c1438e54e6efb49c63066eac58a9eba1c26118bad1509a32ed81b55e3701f85d"
+  },
+  "changed": true
+ },
+ "size": {
+  "amd64": {
+   "from": 56659761,
+   "to": 56660089,
+   "delta": 328
+  },
+  "arm64": {
+   "from": 57233756,
+   "to": 57234905,
+   "delta": 1149
+  }
+ },
+ "config": {
+  "env": {
+   "added": [],
+   "removed": [],
+   "changed": []
+  },
+  "exposed_ports": {
+   "added": [],
+   "removed": []
+  },
+  "volumes": {
+   "added": [],
+   "removed": []
+  }
+ },
+ "dockerfile": {
+  "amd64": "",
+  "arm64": ""
+ },
+ "packages": {
+  "amd64": {
+   "apk": {
+    "added": [],
+    "removed": [],
+    "upgraded": [
+     {
+      "name": "libxml2",
+      "from": "2.13.9-r3",
+      "to": "2.13.9-r5",
+      "purl": "pkg:apk/alpine/libxml2@2.13.9-r5?arch=x86_64&distro=alpine-3.24.4"
+     }
+    ],
+    "downgraded": []
+   }
+  },
+  "arm64": {
+   "apk": {
+    "added": [],
+    "removed": [],
+    "upgraded": [
+     {
+      "name": "libxml2",
+      "from": "2.13.9-r3",
+      "to": "2.13.9-r5",
+      "purl": "pkg:apk/alpine/libxml2@2.13.9-r5?arch=aarch64&distro=alpine-3.24.4"
+     }
+    ],
+    "downgraded": []
+   }
+  }
+ },
+ "totals": {
+  "added": 0,
+  "removed": 0,
+  "upgraded": 2,
+  "downgraded": 0
+ }
+}
