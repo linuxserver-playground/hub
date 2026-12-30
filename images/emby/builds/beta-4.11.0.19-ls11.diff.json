@@ -1,0 +1,123 @@
+{
+ "image": "emby",
+ "branch": "beta",
+ "tag": "beta-4.11.0.19-ls11",
+ "previous_tag": "beta-4.11.0.19-ls10",
+ "classification": "packages",
+ "reasons": [
+  "packages changed",
+  "1 commit (aec16ff → b1a453b): the pipeline's own package table update"
+ ],
+ "upstream": {
+  "from": "4.11.0.19",
+  "to": "4.11.0.19",
+  "changed": false
+ },
+ "commit": {
+  "from": "aec16ffe9e4bd76f387b931f199644c47cdc3939",
+  "to": "b1a453bdf4c6bafbc131d56175f68b23d0f39982",
+  "changed": true,
+  "compare_url": "https://github.com/linuxserver-playground/docker-emby/compare/aec16ffe9e4bd76f387b931f199644c47cdc3939...b1a453bdf4c6bafbc131d56175f68b23d0f39982",
+  "commits": [
+   {
+    "sha": "b1a453bdf4c6bafbc131d56175f68b23d0f39982",
+    "subject": "Update package versions [skip ci]",
+    "author": {
+     "name": "github-actions[bot]",
+     "login": "github-actions[bot]"
+    },
+    "date": "2026-11-25T08:13:13Z",
+    "url": "https://github.com/linuxserver-playground/docker-emby/commit/b1a453bdf4c6bafbc131d56175f68b23d0f39982",
+    "bot": true
+   }
+  ],
+  "count": 1,
+  "truncated": false,
+  "areas": {
+   "packages": 1
+  }
+ },
+ "trigger": "packages",
+ "base": {
+  "from": {
+   "family": "ubuntu",
+   "image": "ghcr.io/linuxserver-playground/baseimage-ubuntu:resolute",
+   "digest": "sha256:a44688d5617b27712df6770f62ca32516191b2728cbfe6b08da12acff4175797"
+  },
+  "to": {
+   "family": "ubuntu",
+   "image": "ghcr.io/linuxserver-playground/baseimage-ubuntu:resolute",
+   "digest": "sha256:a44688d5617b27712df6770f62ca32516191b2728cbfe6b08da12acff4175797"
+  },
+  "changed": false
+ },
+ "size": {
+  "amd64": {
+   "from": 481607275,
+   "to": 481622860,
+   "delta": 15585
+  },
+  "arm64": {
+   "from": 232975529,
+   "to": 232988562,
+   "delta": 13033
+  }
+ },
+ "config": {
+  "env": {
+   "added": [],
+   "removed": [],
+   "changed": []
+  },
+  "exposed_ports": {
+   "added": [],
+   "removed": []
+  },
+  "volumes": {
+   "added": [],
+   "removed": []
+  }
+ },
+ "dockerfile": {
+  "amd64": "",
+  "arm64": ""
+ },
+ "packages": {
+  "amd64": {
+   "deb": {
+    "added": [],
+    "removed": [],
+    "upgraded": [
+     {
+      "name": "libexpat1",
+      "from": "2.7.4-1ubuntu0.2",
+      "to": "2.7.4-1ubuntu0.3",
+      "purl": "pkg:deb/ubuntu/libexpat1@2.7.4-1ubuntu0.3?arch=amd64&distro=ubuntu-26.04&upstream=expat"
+     }
+    ],
+    "downgraded": []
+   }
+  },
+  "arm64": {
+   "deb": {
+    "added": [],
+    "removed": [],
+    "upgraded": [
+     {
+      "name": "libexpat1",
+      "from": "2.7.4-1ubuntu0.2",
+      "to": "2.7.4-1ubuntu0.3",
+      "purl": "pkg:deb/ubuntu/libexpat1@2.7.4-1ubuntu0.3?arch=arm64&distro=ubuntu-26.04&upstream=expat"
+     }
+    ],
+    "downgraded": []
+   }
+  }
+ },
+ "totals": {
+  "added": 0,
+  "removed": 0,
+  "upgraded": 2,
+  "downgraded": 0
+ }
+}
