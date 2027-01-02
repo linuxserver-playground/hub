@@ -1,0 +1,280 @@
+{
+ "image": "webtop",
+ "branch": "arch-i3",
+ "tag": "arch-i3-2026-11-27-ls17",
+ "previous_tag": "arch-i3-2026-11-27-ls16",
+ "classification": "base",
+ "reasons": [
+  "base image digest changed",
+  "packages changed",
+  "1 commit (a330d2a → 8684b5b): the pipeline's own package table update"
+ ],
+ "upstream": {
+  "from": "2026-11-27",
+  "to": "2026-11-27",
+  "changed": false
+ },
+ "commit": {
+  "from": "a330d2a10dede2cdaeb70345e8c743ede5a7f7fb",
+  "to": "8684b5bc5c15225d7695ad850103be7e7133ee1b",
+  "changed": true,
+  "compare_url": "https://github.com/linuxserver-playground/docker-webtop/compare/a330d2a10dede2cdaeb70345e8c743ede5a7f7fb...8684b5bc5c15225d7695ad850103be7e7133ee1b",
+  "commits": [
+   {
+    "sha": "8684b5bc5c15225d7695ad850103be7e7133ee1b",
+    "subject": "Update package versions [skip ci]",
+    "author": {
+     "name": "github-actions[bot]",
+     "login": "github-actions[bot]"
+    },
+    "date": "2026-11-27T17:50:19Z",
+    "url": "https://github.com/linuxserver-playground/docker-webtop/commit/8684b5bc5c15225d7695ad850103be7e7133ee1b",
+    "bot": true
+   }
+  ],
+  "count": 1,
+  "truncated": false,
+  "areas": {
+   "packages": 1
+  }
+ },
+ "trigger": "packages",
+ "base": {
+  "from": {
+   "family": "selkies",
+   "image": "ghcr.io/linuxserver-playground/baseimage-selkies:arch",
+   "digest": "sha256:d45d565b667eb72fe8d6b6b1d407039407094fc6b23da936bd99191bcfacd488"
+  },
+  "to": {
+   "family": "selkies",
+   "image": "ghcr.io/linuxserver-playground/baseimage-selkies:arch",
+   "digest": "sha256:1aa9d0c8e46a1f22442045ef89af17c3f4a47fafcdebc1e6cebcda8b1511e6c6"
+  },
+  "changed": true
+ },
+ "size": {
+  "amd64": {
+   "from": 1437370583,
+   "to": 1430898852,
+   "delta": -6471731
+  },
+  "arm64": {
+   "from": 1487561481,
+   "to": 1477472691,
+   "delta": -10088790
+  }
+ },
+ "config": {
+  "env": {
+   "added": [],
+   "removed": [],
+   "changed": []
+  },
+  "exposed_ports": {
+   "added": [],
+   "removed": []
+  },
+  "volumes": {
+   "added": [],
+   "removed": []
+  }
+ },
+ "dockerfile": {
+  "amd64": "",
+  "arm64": ""
+ },
+ "packages": {
+  "amd64": {
+   "alpm": {
+    "added": [
+     {
+      "name": "libxslt",
+      "version": "1.1.45-3",
+      "purl": "pkg:alpm/arch/libxslt@1.1.45-3?arch=x86_64&distro=arch-rolling&upstream=libxslt"
+     }
+    ],
+    "removed": [],
+    "upgraded": [
+     {
+      "name": "chromium",
+      "from": "158.0.8127.88-1",
+      "to": "158.0.8127.88-2",
+      "purl": "pkg:alpm/arch/chromium@158.0.8127.88-2?arch=x86_64&distro=arch-rolling&upstream=chromium"
+     },
+     {
+      "name": "docker-compose",
+      "from": "5.8.0-1",
+      "to": "5.8.1-1",
+      "purl": "pkg:alpm/arch/docker-compose@5.8.1-1?arch=x86_64&distro=arch-rolling&upstream=docker-compose"
+     },
+     {
+      "name": "flex",
+      "from": "2.7.6-1",
+      "to": "2.7.9-1",
+      "purl": "pkg:alpm/arch/flex@2.7.9-1?arch=x86_64&distro=arch-rolling&upstream=flex"
+     },
+     {
+      "name": "pdfio",
+      "from": "1.6.6-1",
+      "to": "1.6.7-1",
+      "purl": "pkg:alpm/arch/pdfio@1.6.7-1?arch=x86_64&distro=arch-rolling&upstream=pdfio"
+     }
+    ],
+    "downgraded": []
+   },
+   "go-module": {
+    "added": [
+     {
+      "name": "github.com/docker/secrets-engine/secrets",
+      "version": "v1.0.0",
+      "purl": "pkg:golang/github.com/docker/secrets-engine/secrets@v1.0.0"
+     }
+    ],
+    "removed": [
+     {
+      "name": "connectrpc.com/connect",
+      "version": "v1.19.1",
+      "purl": "pkg:golang/connectrpc.com/connect@v1.19.1"
+     },
+     {
+      "name": "github.com/docker/secrets-engine/x",
+      "version": "v0.8.5",
+      "purl": "pkg:golang/github.com/docker/secrets-engine/x@v0.8.5"
+     }
+    ],
+    "upgraded": [
+     {
+      "name": "github.com/docker/cli",
+      "from": "v29.10.0+incompatible",
+      "to": "v29.10.1+incompatible",
+      "purl": "pkg:golang/github.com/docker/cli@v29.10.1%2Bincompatible"
+     },
+     {
+      "name": "github.com/docker/secrets-engine/client",
+      "from": "v0.2.2",
+      "to": "v1.0.0",
+      "purl": "pkg:golang/github.com/docker/secrets-engine/client@v1.0.0"
+     },
+     {
+      "name": "github.com/klauspost/compress",
+      "from": "v1.20.0",
+      "to": "v1.20.5",
+      "purl": "pkg:golang/github.com/klauspost/compress@v1.20.5"
+     },
+     {
+      "name": "github.com/mattn/go-shellwords",
+      "from": "v1.0.16",
+      "to": "v1.0.17",
+      "purl": "pkg:golang/github.com/mattn/go-shellwords@v1.0.17"
+     },
+     {
+      "name": "tags.cncf.io/container-device-interface",
+      "from": "v1.1.1",
+      "to": "v1.1.2",
+      "purl": "pkg:golang/tags.cncf.io/container-device-interface@v1.1.2"
+     }
+    ],
+    "downgraded": []
+   }
+  },
+  "arm64": {
+   "alpm": {
+    "added": [
+     {
+      "name": "libxslt",
+      "version": "1.1.45-3",
+      "purl": null
+     }
+    ],
+    "removed": [],
+    "upgraded": [
+     {
+      "name": "chromium",
+      "from": "158.0.8127.88-1",
+      "to": "158.0.8127.88-2",
+      "purl": null
+     },
+     {
+      "name": "docker-compose",
+      "from": "5.8.0-1",
+      "to": "5.8.1-1",
+      "purl": null
+     },
+     {
+      "name": "flex",
+      "from": "2.7.6-1",
+      "to": "2.7.9-1",
+      "purl": null
+     },
+     {
+      "name": "pdfio",
+      "from": "1.6.6-1",
+      "to": "1.6.7-1",
+      "purl": null
+     }
+    ],
+    "downgraded": []
+   },
+   "go-module": {
+    "added": [
+     {
+      "name": "github.com/docker/secrets-engine/secrets",
+      "version": "v1.0.0",
+      "purl": "pkg:golang/github.com/docker/secrets-engine/secrets@v1.0.0"
+     }
+    ],
+    "removed": [
+     {
+      "name": "connectrpc.com/connect",
+      "version": "v1.19.1",
+      "purl": "pkg:golang/connectrpc.com/connect@v1.19.1"
+     },
+     {
+      "name": "github.com/docker/secrets-engine/x",
+      "version": "v0.8.5",
+      "purl": "pkg:golang/github.com/docker/secrets-engine/x@v0.8.5"
+     }
+    ],
+    "upgraded": [
+     {
+      "name": "github.com/docker/cli",
+      "from": "v29.10.0+incompatible",
+      "to": "v29.10.1+incompatible",
+      "purl": "pkg:golang/github.com/docker/cli@v29.10.1%2Bincompatible"
+     },
+     {
+      "name": "github.com/docker/secrets-engine/client",
+      "from": "v0.2.2",
+      "to": "v1.0.0",
+      "purl": "pkg:golang/github.com/docker/secrets-engine/client@v1.0.0"
+     },
+     {
+      "name": "github.com/klauspost/compress",
+      "from": "v1.20.0",
+      "to": "v1.20.5",
+      "purl": "pkg:golang/github.com/klauspost/compress@v1.20.5"
+     },
+     {
+      "name": "github.com/mattn/go-shellwords",
+      "from": "v1.0.16",
+      "to": "v1.0.17",
+      "purl": "pkg:golang/github.com/mattn/go-shellwords@v1.0.17"
+     },
+     {
+      "name": "tags.cncf.io/container-device-interface",
+      "from": "v1.1.1",
+      "to": "v1.1.2",
+      "purl": "pkg:golang/tags.cncf.io/container-device-interface@v1.1.2"
+     }
+    ],
+    "downgraded": []
+   }
+  }
+ },
+ "totals": {
+  "added": 4,
+  "removed": 4,
+  "upgraded": 18,
+  "downgraded": 0
+ }
+}
